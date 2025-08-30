@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> NagemShivakumar Puppala | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+    }
+    header {
+      background: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 { font-size: 1.2rem; margin: 0; }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 500;
+    }
+    section { padding: 3rem 2rem; max-width: 1000px; margin: auto; }
+    h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+    p { line-height: 1.6; }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      margin-top: 1rem;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #334155;
+      transition: 0.2s;
+    }
+    .btn:hover { background: #e2e8f0; }
+    .skills span, .tags span {
+      display: inline-block;
+      margin: 0.3rem;
+      padding: 0.4rem 0.8rem;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 20px;
+      font-size: 0.85rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1rem;
+      transition: box-shadow 0.2s;
+    }
+    .card:hover { box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #e2e8f0;
+      font-size: 0.9rem;
+      background: #fff;
+    }
+    footer a { margin: 0 0.5rem; color: #334155; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> NagemShivakumar Puppala</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi 👋 I’m <strong>NagemShivakumar Puppala</strong>, an aspiring <b>AI/ML & Web Developer</b>. Passionate about building practical web apps
+      and beginner‑friendly machine learning projects. Strong in Python, JavaScript, and problem solving. Open to internships and
+      entry‑level roles.
+    </p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Python</span><span>JavaScript</span><span>React</span><span>HTML & CSS</span><span>Git & GitHub</span>
+      
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Personal Portfolio</h3>
+        <p>This website – clean, responsive portfolio.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </div>
+      <div class="card">
+        <h3>Spam Classifier</h3>
+        <p>Naive Bayes model with text preprocessing and evaluation.</p>
+        <div class="tags"><span>Python</span><span>ML</span><span>scikit-learn</span></div>
+      </div>
+      <div class="card">
+        <h3>Weather App</h3>
+        <p>Fetches real‑time weather by city using public API.</p>
+        <div class="tags"><span>JavaScript</span><span>API</span></div>
+      </div>
+      <div class="card">
+        <h3>To‑Do App</h3>
+        <p>Minimal to‑do app with localStorage persistence.</p>
+        <div class="tags"><span>React</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><i class="fa-solid fa-envelope"></i> puppalasaishivabros@gmail.com</p>
+    <p><i class="fa-solid fa-phone"></i> +91‑8074418704</p>
+    <p><i class="fa-brands fa-github"></i> <a href="https://github.com/your-username">github.com/shivpuppalaofficials</a></p>
+    <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/your-username/">linkedin.com/in/Nagem Shiva Kumar Puppala</a></p>
+  </section>
+
+  <footer>
+    © 2025 Shivakumar Puppala. Built with ❤️ using HTML, CSS, and JS.
+  </footer>
+
+</body>
+</html>
